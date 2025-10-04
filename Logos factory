@@ -1,0 +1,141 @@
+<!doctype html>
+
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Logos Factory — Diseño Creativo de Logotipos</title>
+  <meta name="description" content="Logos Factory — logotipos profesionales y creativos para negocios, emprendimientos y marcas personales.">
+  <style>
+    :root{--accent:#0b76ef;--bg:#0f1720;--card:#0b1220;--muted:#98a0b3}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial; margin:0; background:linear-gradient(180deg,#071025 0%, #081427 100%); color:#e6eef8; -webkit-font-smoothing:antialiased}
+    header{padding:28px 20px; display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo-mark{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#5ee3ff);display:flex;align-items:center;justify-content:center;color:#04233a;font-weight:700}
+    h1{font-size:28px;margin:0}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+    main{max-width:1050px;margin:28px auto;padding:0 20px}
+    .grid{display:grid;grid-template-columns:1fr 360px;gap:24px}
+    .card{background:rgba(255,255,255,0.03);padding:20px;border-radius:12px}
+    .services{display:flex;flex-direction:column;gap:12px}
+    .service{padding:12px;border-radius:8px;background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent);border:1px solid rgba(255,255,255,0.03)}
+    .cta{display:inline-block;padding:10px 16px;border-radius:8px;background:var(--accent);color:#04233a;font-weight:600;text-decoration:none}
+    .portfolio{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .thumb{background:#091424;height:120px;border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-weight:700}
+    .testimonials{display:flex;flex-direction:column;gap:12px}
+    footer{max-width:1050px;margin:22px auto;padding:20px;color:var(--muted);text-align:center}
+    form input, form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:inherit}
+    form label{font-size:13px;color:var(--muted);display:block;margin-bottom:6px}
+    @media (max-width:900px){.grid{grid-template-columns:1fr}.portfolio{grid-template-columns:repeat(2,1fr)} .thumb{height:100px} .brand h1{font-size:20px}}
+    @media (max-width:520px){.portfolio{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo-mark">LF</div>
+      <div>
+        <h1>Logos Factory</h1>
+        <p class="lead">Logotipos creativos para negocios, emprendimientos y marcas personales</p>
+      </div>
+    </div>
+    <nav>
+      <a class="cta" href="#contacto">Pide una cotización</a>
+    </nav>
+  </header>  <main>
+    <section class="grid">
+      <div>
+        <div class="card">
+          <h2>Creamos logotipos memorables</h2>
+          <p style="color:var(--muted)">En <strong>Logos Factory</strong> diseñamos logotipos únicos y versátiles que cuentan la historia de tu marca. Desde el concepto hasta los archivos finales (SVG, PNG, PDF), hacemos el proceso simple y rápido.</p><h3 style="margin-top:16px">Servicios</h3>
+      <div class="services">
+        <div class="service"><strong>Logo e Identidad Visual</strong><div style="color:var(--muted);margin-top:6px">Logotipo principal, secundario y sistema de colores</div></div>
+        <div class="service"><strong>Rediseño de Logo</strong><div style="color:var(--muted);margin-top:6px">Moderniza un logo existente sin perder reconocimiento</div></div>
+        <div class="service"><strong>Papelería y Mockups</strong><div style="color:var(--muted);margin-top:6px">Tarjetas de presentación, avatares para redes, mockups de productos</div></div>
+      </div>
+
+      <h3 style="margin-top:18px">¿Por qué elegirnos?</h3>
+      <ul style="color:var(--muted);margin:8px 0 0 18px">
+        <li>Entrega rápida y revisiones claras</li>
+        <li>Conceptos originales — sin plantillas</li>
+        <li>Archivos listos para web e impresión</li>
+      </ul>
+
+      <p style="margin-top:18px"><a class="cta" href="#contacto">Inicia tu proyecto</a></p>
+    </div>
+
+    <div style="margin-top:18px" class="card">
+      <h3>Portafolio</h3>
+      <div class="portfolio" aria-hidden="true">
+        <div class="thumb">Marca A</div>
+        <div class="thumb">Marca B</div>
+        <div class="thumb">Marca C</div>
+        <div class="thumb">Marca D</div>
+        <div class="thumb">Marca E</div>
+        <div class="thumb">Marca F</div>
+      </div>
+    </div>
+
+    <div style="margin-top:18px" class="card">
+      <h3>Testimonios</h3>
+      <div class="testimonials">
+        <div style="color:var(--muted)">“Rápidos, creativos y con gran comunicación — nuestras ventas mejoraron después del rebranding.” — Ana (Cafetería)</div>
+        <div style="color:var(--muted)">“Captaron nuestra idea a la perfección.” — Marco (CEO de Startup)</div>
+      </div>
+    </div>
+  </div>
+
+  <aside>
+    <div class="card">
+      <h3>Contacto / Cotización</h3>
+      <p style="color:var(--muted)">Cuéntanos sobre tu proyecto y te enviaremos una cotización personalizada.</p>
+      <form id="contacto" onsubmit="handleSubmit(event)">
+        <label for="name">Nombre</label>
+        <input id="name" name="name" placeholder="Tu nombre" required>
+
+        <label for="email">Correo electrónico</label>
+        <input id="email" name="email" type="email" placeholder="tu@ejemplo.com" required>
+
+        <label for="budget">Presupuesto estimado (opcional)</label>
+        <input id="budget" name="budget" placeholder="$500 - $2000">
+
+        <label for="message">Detalles del proyecto</label>
+        <textarea id="message" name="message" rows="5" placeholder="Describe tu marca y lo que necesitas" required></textarea>
+
+        <div style="margin-top:10px;display:flex;gap:8px">
+          <button type="submit" class="cta">Enviar mensaje</button>
+          <a href="#" onclick="fakeDemo();return false" style="align-self:center;color:var(--muted);text-decoration:underline;font-size:14px">Ver precios</a>
+        </div>
+        <p id="sent" style="display:none;margin-top:10px;color:var(--muted)">Mensaje preparado — copia y pégalo en tu correo electrónico o envíalo por tu plataforma.</p>
+      </form>
+    </div>
+
+    <div style="margin-top:18px" class="card">
+      <h4>Datos rápidos</h4>
+      <ul style="color:var(--muted);margin:8px 0 0 18px">
+        <li>Bocetos iniciales en 48 horas</li>
+        <li>Ideas ilimitadas de concepto (en paquetes seleccionados)</li>
+        <li>Derechos comerciales incluidos</li>
+      </ul>
+    </div>
+  </aside>
+</section>
+
+<section style="margin-top:22px;text-align:center;color:var(--muted)">
+  <small>¿Quieres esta página en línea? Te puedo guiar para publicarla gratis en GitHub Pages o Netlify.</small>
+</section>
+
+  </main>  <footer>
+    © Logos Factory — Diseñado con dedicación • <span style="color:var(--muted)">Sin plantillas, todo personalizado</span>
+  </footer>  <script>
+    function handleSubmit(e){
+      e.preventDefault();
+      document.getElementById('sent').style.display='block';
+      setTimeout(()=>{alert('Formulario preparado. Copia los campos y envíalos por correo electrónico o plataforma.');},100);
+    }
+    function fakeDemo(){
+      alert('Los precios varían según el alcance. Paquetes típicos de logo desde $150.');
+    }
+  </script></body>
+</html>
